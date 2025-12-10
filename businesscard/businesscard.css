@@ -1,0 +1,25 @@
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 20px;
+}
+
+#main {
+    margin: 0 auto;
+    text-align: center;
+    color: rgb(98, 62, 14);
+    padding-top : 20px;
+    width: 400px;
+    height: 200px;
+    background-color: rgb(172, 172, 248);
+    display: flex;
+    border-bottom: solid rgb(65, 151, 230) 6px;;
+    justify-content: space-around;
+}
+
+img {
+    width: 150px;
+}
+
+#main:hover{
+    background: rgb(172, 239, 239);
+}
